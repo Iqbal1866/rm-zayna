@@ -1,0 +1,9 @@
+{
+  "name": "Rumah Makan Zayna - Kasir",
+  "short_name": "Kasir Zayna",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#173f35",
+  "description": "Aplikasi pemesanan dan pembayaran Rumah Makan Zayna"
+}
